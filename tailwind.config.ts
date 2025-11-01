@@ -81,11 +81,28 @@ export default {
           busy: "rgb(239 68 68)",
           offline: "rgb(156 163 175)",
         },
+        tier: {
+          "1": "hsl(var(--tier-1) / <alpha-value>)",
+          "1-foreground": "hsl(var(--tier-1-foreground) / <alpha-value>)",
+          "1-bg": "hsl(var(--tier-1-bg) / <alpha-value>)",
+          "2": "hsl(var(--tier-2) / <alpha-value>)",
+          "2-foreground": "hsl(var(--tier-2-foreground) / <alpha-value>)",
+          "2-bg": "hsl(var(--tier-2-bg) / <alpha-value>)",
+          "3": "hsl(var(--tier-3) / <alpha-value>)",
+          "3-foreground": "hsl(var(--tier-3-foreground) / <alpha-value>)",
+          "3-bg": "hsl(var(--tier-3-bg) / <alpha-value>)",
+        },
+        urgency: {
+          low: "hsl(var(--urgency-low) / <alpha-value>)",
+          medium: "hsl(var(--urgency-medium) / <alpha-value>)",
+          high: "hsl(var(--urgency-high) / <alpha-value>)",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
+        heading: ["var(--font-heading)"],
       },
       keyframes: {
         "accordion-down": {
